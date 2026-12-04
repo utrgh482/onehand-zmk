@@ -35,13 +35,10 @@
 
     behaviors {
         /* Space 짧게 / Shift 길게. 빠르게 칠 때 Shift로 오인되지 않게 tap-preferred */
-        sft_spc: shift_space {
-            compatible = "zmk,behavior-hold-tap";
-            #binding-cells = <2>;
-            flavor = "tap-preferred";
-            tapping-term-ms = <200>;
-            quick-tap-ms = <150>;
-            bindings = <&kp>, <&kp>;
+        sft_spc: shift_space { compatible = "zmk,behavior-hold-tap"; #binding-cells = <2>;
+            flavor = "tap-preferred"; tapping-term-ms = <300>; quick-tap-ms = <200>;
+            require-prior-idle-ms = <150>; retro-tap;
+            bindings = <&kp>, <&kp>; };
         };
     };
 
