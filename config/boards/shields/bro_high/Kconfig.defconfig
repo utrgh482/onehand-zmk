@@ -1,0 +1,6 @@
+if SHIELD_BRO_HIGH
+
+config ZMK_KEYBOARD_NAME
+    default "OneHand-B"
+
+endif

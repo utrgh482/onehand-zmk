@@ -1,0 +1,2 @@
+config SHIELD_BRO_HIGH
+    def_bool $(shields_list_contains,bro_high)
